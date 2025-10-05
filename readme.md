@@ -1,0 +1,1 @@
+https://discord.com/oauth2/authorize?client_id=1424415299167584277&permissions=2147576896&integration_type=0&scope=bot+applications.commands
